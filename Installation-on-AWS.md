@@ -1,3 +1,5 @@
+By [vanshyp](https://github.com/vanshyp)
+
 Follow this tutorial to launch a Linux VM on Amazon EC2:
 https://aws.amazon.com/getting-started/launch-a-virtual-machine-B-0/
 
